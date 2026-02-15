@@ -1,0 +1,13 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/WorkSans.ttf",
+      "sha1": "f7948392bdd91cb15db72254357f32d25b8566c0"
+    },
+    {
+      "path": "assets/fonts/WorkSans_old.ttf",
+      "sha1": "5e0183b29b57c54595c62ac6bc223b21f1434226"
+    }
+  ]
+}
